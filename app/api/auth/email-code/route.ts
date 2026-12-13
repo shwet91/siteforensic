@@ -80,6 +80,13 @@ export async function POST(request: NextRequest) {
       path: "/",
       maxAge: 10 * 60,
     });
+    response.cookies.set("sf_pending_email", email, {
+      httpOnly: true,
+      secure: process.env.NODE_ENV === "production",
+      sameSite: "lax",
+      path: "/api/auth",
+      maxAge: 10 * 60,
+    });
     return response;
   } catch {
     return json("The authentication service is unavailable. Please try again.", 502);

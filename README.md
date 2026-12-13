@@ -14,7 +14,7 @@ Open [http://localhost:3000](http://localhost:3000). Check the production build 
 ## Data and service boundaries
 
 - `data/pqc-index.json` is the public CC0 PQC snapshot downloaded from the reference site on December 13, 2026. Its 116 entries drive the index table, filters, sorting, pagination, and downloads.
-- The email-code tab proxies the captured Supabase signup request through `/api/auth/email-code`. A server-only publishable/anon key is configured in `.env.local`; use `.env.example` when setting up another environment. The password tab remains a placeholder.
+- The email-code tab sends the signup request through `/api/auth/email-code`, then submits the emailed six-digit code through `/api/auth/verify-code`. The server binds verification to the email from the send step, forwards Supabase's `type: "signup"` payload, and stores returned session tokens in HttpOnly cookies. A server-only publishable/anon key is configured in `.env.local`; use `.env.example` when setting up another environment. The password tab remains a placeholder.
 - Website reports are visual previews. The original forensic scan and x402 payment gateway are not part of this project.
 - The contact form validates locally and does not send messages. Privacy and terms pages use clearly labeled condensed placeholder text.
 
