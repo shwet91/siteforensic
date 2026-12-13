@@ -1,0 +1,13 @@
+# SiteForensic
+
+SiteForensic is a website intelligence and forensic analysis platform.
+
+## Public pages
+- /: Website intelligence homepage
+- /pqc-index: Post-quantum readiness index
+- /x402: x402 protocol documentation
+- /pricing: Plans and API pricing
+- /contact: Contact form
+
+## API
+The original SiteForensic production API uses x402 payments on Base Mainnet. This local clone provides a visual interface only.

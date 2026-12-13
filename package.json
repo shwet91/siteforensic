@@ -1,0 +1,29 @@
+{
+  "name": "siteforensic-clone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test:auth": "node tests/auth-proxy-smoke.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "latest",
+    "@fontsource-variable/space-grotesk": "latest",
+    "lucide-react": "latest",
+    "next": "16.5.1",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "16.5.1",
+    "typescript": "latest"
+  }
+}
